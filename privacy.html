@@ -17,19 +17,18 @@
 </head>
 <body>
   <h1>Política de privacidad de Kalen</h1>
-  <p><strong>Última actualización:</strong> 30 de noviembre de 2026.</p>
+  <p><strong>Última actualización:</strong> 1 de diciembre de 2026.</p>
 
   <div class="card">
     <h2>1. Datos que tratamos</h2>
     <ul>
       <li><strong>Cuenta (Google Sign-In):</strong> correo electrónico y nombre visible, guardados solo en el dispositivo. No almacenamos contraseñas; la autenticación la gestiona Google.</li>
-      <li><strong>Respaldo en Google Drive:</strong> con tu autorización se sube un ZIP con las bases de datos y preferencias a tu propio <code>appDataFolder</code> (scope <code>drive.appdata</code>).</li>
-      <li><strong>Progreso y preferencias:</strong> palabras, verbos, racha, nivel, logros, tema, idioma nativo y ajustes de audio, guardados localmente.</li>
+      <li><strong>Respaldo en Google Drive:</strong> con tu autorización se sube un ZIP con las bases de datos y preferencias a tu propio <code>appDataFolder</code> (scope <code>drive.appdata</code>). Kalen no aplica cifrado adicional a ese ZIP; la protección depende de tu cuenta de Google.</li>
+      <li><strong>Progreso y preferencias:</strong> palabras, verbos, racha, nivel, logros, misiones, tema, idioma nativo, ajustes de audio y contadores locales de frecuencia de anuncios (<code>ad_state</code>), guardados localmente.</li>
       <li><strong>Voz:</strong> el permiso <code>RECORD_AUDIO</code> se usa para práctica de pronunciación; el audio se procesa en el dispositivo y no se sube a servidores de Kalen.</li>
-      <li><strong>Traducción:</strong> ML Kit procesa el texto en el dispositivo.</li>
+      <li><strong>Traducción:</strong> ML Kit procesa el texto en el dispositivo. ML Kit puede descargar modelos de idioma desde Google.</li>
       <li><strong>Anuncios:</strong> AdMob y UMP pueden tratar identificadores publicitarios y datos de interacción según tu consentimiento. Puedes cambiarlo en Ajustes → Opciones de privacidad.</li>
-      <li><strong>Diagnósticos:</strong> Sentry solo se activa si la build incluye DSN; recibe stack traces, sin textos del usuario. La recopilación de PII por defecto y el nombre del servidor están desactivados.</li>
-      <li><strong>Kalen AI Buddy:</strong> las conversaciones de práctica se procesan íntegramente en el dispositivo con reglas y recursos incluidos en la app. El texto escrito no se envía a Kalen, Google, Sentry ni a servidores externos. Las transcripciones solo viven en memoria mientras la conversación está abierta: no se guardan en la base de datos ni entran en el respaldo de Drive. AI Buddy no usa micrófono ni solicita permisos nuevos.</li>
+      <li><strong>Diagnósticos:</strong> Sentry solo se activa si la build incluye DSN; recibe stack traces, versión de app/dispositivo y eventos anónimos de inicio/fin de sesión. La recopilación de PII por defecto y el nombre del servidor están desactivados; no se adjuntan textos del usuario.</li>
     </ul>
   </div>
 
@@ -51,13 +50,32 @@
   </div>
 
   <div class="card">
-    <h2>3. Conservación y borrado</h2>
-    <p>No vendemos datos. Solo compartimos con Google (login, Drive, ML Kit, AdMob/UMP) y Sentry (opcional). Los datos locales se conservan hasta borrarlos en la app o desinstalar; el respaldo de Drive se conserva hasta eliminarlo. Las conversaciones de Kalen AI Buddy no se guardan: solo existen en memoria durante la sesión y se descartan al cerrar la pantalla o reiniciar la app.</p>
-    <p>Puedes eliminar todo desde <strong>Ajustes → Eliminar cuenta</strong>. La app borra primero el respaldo en la nube y solo después los datos locales: si el borrado en Drive falla, conserva tus datos y muestra un error. También puedes usar la <a href="account-deletion.html">página pública de eliminación</a>.</p>
+    <h2>3. Conservación y terceros</h2>
+    <p>No vendemos datos. Solo compartimos con los proveedores necesarios para operar la app: Google (login, Drive, ML Kit, AdMob/UMP), Sentry (diagnósticos opcionales) y proveedores de contenido/modelos que reciben peticiones HTTP estándar (IP y user agent): <code>alphacephei.com</code> (modelo de voz Vosk) y <code>archive.org</code> / Cloudflare R2 (audio de podcasts).</p>
+    <p>Los datos locales se conservan hasta borrarlos en la app o desinstalar; el respaldo de Drive se conserva hasta eliminarlo. Puedes eliminar todo desde <strong>Ajustes → Eliminar cuenta</strong>. La app borra primero el respaldo en la nube y solo después los datos locales: si el borrado en Drive falla, conserva tus datos y muestra un error. También puedes usar la <a href="account-deletion.html">página pública de eliminación</a>.</p>
   </div>
 
   <div class="card">
-    <h2>4. Contacto</h2>
+    <h2>4. Data Safety (Google Play)</h2>
+    <p>Para el formulario de Play Console se declaran estas categorías:</p>
+    <ul>
+      <li><strong>Información personal:</strong> correo electrónico y nombre.</li>
+      <li><strong>Actividad en la app:</strong> progreso de aprendizaje, racha, logros y contadores locales de frecuencia de anuncios.</li>
+      <li><strong>Audio:</strong> voz usada solo en el dispositivo para práctica de pronunciación.</li>
+      <li><strong>Identificadores:</strong> ID publicitario, solo si el consentimiento permite anuncios.</li>
+      <li><strong>Diagnósticos:</strong> informes de fallos y eventos anónimos de sesión, solo si Sentry está habilitado.</li>
+    </ul>
+    <p>La recogida se vincula a la identidad únicamente en el respaldo opcional de Drive, controlado por la cuenta de Google del usuario.</p>
+  </div>
+
+  <div class="card">
+    <h2>5. Menores</h2>
+    <p>Kalen no está dirigida a menores de 13 años. Si un menor usa la app, se recomienda supervisión adulta.</p>
+  </div>
+
+  <div class="card">
+    <h2>6. Cambios y contacto</h2>
+    <p>Las actualizaciones se publicarán en esta página y, cuando sea relevante, se anunciarán en la app.</p>
     <p>Preocupaciones de privacidad o ayuda con el borrado: <strong>kalen.learn@gmail.com</strong>.</p>
     <p><a href="terms.html">Términos de uso</a> · <a href="index.html">Inicio</a></p>
   </div>
