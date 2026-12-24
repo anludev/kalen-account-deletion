@@ -17,7 +17,7 @@
 </head>
 <body>
   <h1>Política de privacidad de Kalen</h1>
-  <p><strong>Última actualización:</strong> 1 de diciembre de 2026.</p>
+  <p><strong>Última actualización:</strong> 3 de diciembre de 2026.</p>
 
   <div class="card">
     <h2>1. Datos que tratamos</h2>
@@ -28,7 +28,6 @@
       <li><strong>Voz:</strong> el permiso <code>RECORD_AUDIO</code> se usa para práctica de pronunciación; el audio se procesa en el dispositivo y no se sube a servidores de Kalen.</li>
       <li><strong>Traducción:</strong> ML Kit procesa el texto en el dispositivo. ML Kit puede descargar modelos de idioma desde Google.</li>
       <li><strong>Anuncios:</strong> AdMob y UMP pueden tratar identificadores publicitarios y datos de interacción según tu consentimiento. Puedes cambiarlo en Ajustes → Opciones de privacidad.</li>
-      <li><strong>Diagnósticos:</strong> Sentry solo se activa si la build incluye DSN; recibe stack traces, versión de app/dispositivo y eventos anónimos de inicio/fin de sesión. La recopilación de PII por defecto y el nombre del servidor están desactivados; no se adjuntan textos del usuario.</li>
     </ul>
   </div>
 
@@ -51,8 +50,9 @@
 
   <div class="card">
     <h2>3. Conservación y terceros</h2>
-    <p>No vendemos datos. Solo compartimos con los proveedores necesarios para operar la app: Google (login, Drive, ML Kit, AdMob/UMP), Sentry (diagnósticos opcionales) y proveedores de contenido/modelos que reciben peticiones HTTP estándar (IP y user agent): <code>alphacephei.com</code> (modelo de voz Vosk), <code>archive.org</code> y <code>voanews.eu</code> (audio de podcasts) y Cloudflare R2 (transcripciones).</p>
+    <p>No vendemos datos. Solo compartimos con los proveedores necesarios para operar la app: Google (login, Drive, ML Kit, AdMob/UMP) y proveedores de contenido/modelos que reciben peticiones HTTP estándar (IP y user agent): <code>alphacephei.com</code> (modelo de voz Vosk), <code>archive.org</code> y <code>voanews.eu</code> (audio de podcasts) y Cloudflare R2 (transcripciones).</p>
     <p>Los datos locales se conservan hasta borrarlos en la app o desinstalar; el respaldo de Drive se conserva hasta eliminarlo. Puedes eliminar todo desde <strong>Ajustes → Eliminar cuenta</strong>. La app borra primero el respaldo en la nube y solo después los datos locales: si el borrado en Drive falla, conserva tus datos y muestra un error. También puedes usar la <a href="account-deletion.html">página pública de eliminación</a>.</p>
+    <p>El respaldo del sistema Android (<code>allowBackup</code>) está configurado para <strong>excluir</strong> las bases de datos de aprendizaje y los archivos de cuenta y preferencias; por lo tanto, tu progreso no se copia al backup del sistema de Google y solo se sincroniza mediante la función propia de respaldo opcional en tu Google Drive.</p>
   </div>
 
   <div class="card">
@@ -63,14 +63,14 @@
       <li><strong>Actividad en la app:</strong> progreso de aprendizaje, racha, logros y contadores locales de frecuencia de anuncios.</li>
       <li><strong>Audio:</strong> voz usada solo en el dispositivo para práctica de pronunciación.</li>
       <li><strong>Identificadores:</strong> ID publicitario, solo si el consentimiento permite anuncios.</li>
-      <li><strong>Diagnósticos:</strong> informes de fallos y eventos anónimos de sesión, solo si Sentry está habilitado.</li>
+      <li><strong>Sin diagnósticos de fallos:</strong> la app no incluye ningún SDK de crash reporting.</li>
     </ul>
-    <p>La recogida se vincula a la identidad únicamente en el respaldo opcional de Drive, controlado por la cuenta de Google del usuario.</p>
+    <p>La recogida se vincula a la identidad únicamente en el respaldo opcional de Drive, controlado por la cuenta de Google del usuario. El progreso está excluido del backup del sistema Android (<code>allowBackup</code>); el ZIP en Drive es una función propia de la app.</p>
   </div>
 
   <div class="card">
     <h2>5. Menores</h2>
-    <p>Kalen no está dirigida a menores de 13 años. Si un menor usa la app, se recomienda supervisión adulta.</p>
+    <p>Kalen está dirigida a un público de 13 años o más (13+) y no está dirigida a menores de 13 años. Si un menor usa la app, se recomienda supervisión adulta.</p>
   </div>
 
   <div class="card">
